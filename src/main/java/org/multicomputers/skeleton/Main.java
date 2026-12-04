@@ -42,5 +42,8 @@ public class Main {
 
         LOGGER.info("CPU UUID: %s".formatted(computer.CPU.UUID));
         LOGGER.info("Where is disk data: %s".formatted(computer.HDDs.get(0).path));
+
+        computer.EEPROM = "print(\"Hello, MultiComputers!\")";
+        computer.run();
     }
 }
